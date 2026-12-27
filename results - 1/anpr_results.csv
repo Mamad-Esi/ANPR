@@ -1,0 +1,434 @@
+﻿Image,Plate Number,OCR Confidence,Status
+Cars0.png,KLO1CA2555,0.5941,Success
+Cars1.png,PGOMN112,0.3771,Success
+Cars10.png,,0,Not detected
+Cars100.png,KSS50,0.2,Success
+Cars101.png,HR26BC5514,0.9862,Success
+Cars102.png,683611,0.4232,Success
+Cars103.png,Not recognized,0,OCR failed
+Cars104.png,MGOLXB,0.8878,Success
+Cars105.png,JP76546,0.2581,Success
+Cars106.png,Not recognized,0,OCR failed
+Cars107.png,MH208020,0.7629,Success
+Cars108.png,MHO14V8866,0.6673,Success
+Cars109.png,CZI7KODOB,0.6763,Success
+Cars11.png,HORS16K,0.4124,Success
+Cars110.png,,0,Not detected
+Cars111.png,MH20EE7598,0.995,Success
+Cars112.png,SHAKNBK,0.9861,Success
+Cars113.png,WASHINGTONMPEACHWISTATEEVERGRCEN,0.7584,Success
+Cars114.png,Not recognized,0,OCR failed
+Cars115.png,M666YOB,0.5857,Success
+Cars116.png,MK3532,0.9917,Success
+Cars117.png,Not recognized,0,OCR failed
+Cars118.png,JA6ZUAR,0.7817,Success
+Cars119.png,Not recognized,0,OCR failed
+Cars12.png,HH12867237,0.4987,Success
+Cars120.png,B2228HM,0.8606,Success
+Cars121.png,Not recognized,0,OCR failed
+Cars122.png,MANSA,0.8419,Success
+Cars123.png,HR26BC5514,0.9914,Success
+Cars124.png,Not recognized,0,OCR failed
+Cars125.png,RP66887,0.9769,Success
+Cars126.png,05MG19094HOD,0.7769,Success
+Cars127.png,SL,0.5512,Success
+Cars128.png,,0,Not detected
+Cars129.png,OPECLOLVIRGINIA,0.8539,Success
+Cars13.png,BUR216,0.6878,Success
+Cars130.png,HR26BR9044,0.9934,Success
+Cars131.png,Not recognized,0,OCR failed
+Cars132.png,Not recognized,0,OCR failed
+Cars133.png,1268D1,0.6626,Success
+Cars134.png,L9TLC,0.6188,Success
+Cars135.png,62324Z4Q8,0.4253,Success
+Cars136.png,15424G44,0.3868,Success
+Cars137.png,Not recognized,0,OCR failed
+Cars138.png,WWSUAIDECOSCOM,0.4293,Success
+Cars139.png,Not recognized,0,OCR failed
+Cars14.png,ALR486,0.9994,Success
+Cars140.png,CHO1ANOOO1,0.549,Success
+Cars141.png,Not recognized,0,OCR failed
+Cars142.png,,0,Not detected
+Cars143.png,Not recognized,0,OCR failed
+Cars144.png,PEN15,0.9058,Success
+Cars145.png,CHO1ANOOO1,0.549,Success
+Cars146.png,Not recognized,0,OCR failed
+Cars147.png,KLO1CA2555,0.5941,Success
+Cars148.png,MH01BBA550,0.2897,Success
+Cars149.png,OVI626J,0.6,Success
+Cars15.png,Not recognized,0,OCR failed
+Cars150.png,DL8CX4850,0.9985,Success
+Cars151.png,15132DL3CBD,0.2864,Success
+Cars152.png,DL49AK49,0.9102,Success
+Cars153.png,MH208020,0.7629,Success
+Cars154.png,MAKAL0S,0.5836,Success
+Cars155.png,ECB025,0.6789,Success
+Cars156.png,PRIVATE,0.9987,Success
+Cars157.png,BOCTOC4,0.2194,Success
+Cars158.png,COSTARICA,0.9571,Success
+Cars159.png,DL7CN5617,0.8858,Success
+Cars16.png,,0,Not detected
+Cars160.png,QPLATECOH,0.5886,Success
+Cars161.png,M666YOB,0.5857,Success
+Cars162.png,Not recognized,0,OCR failed
+Cars163.png,LR33TEE,0.9688,Success
+Cars164.png,,0,Not detected
+Cars165.png,1053,0.434,Success
+Cars166.png,IWACAR,0.4121,Success
+Cars167.png,15LK10898,0.9999,Success
+Cars168.png,Not recognized,0,OCR failed
+Cars169.png,PRIVATE,0.9987,Success
+Cars17.png,YSX213,0.9028,Success
+Cars170.png,,0,Not detected
+Cars171.png,BUR216,0.6878,Success
+Cars172.png,09YSC,0.5851,Success
+Cars173.png,VIRGINIAVHY9051,0.6061,Success
+Cars174.png,,0,Not detected
+Cars175.png,,0,Not detected
+Cars176.png,,0,Not detected
+Cars177.png,GOOD,0.9367,Success
+Cars178.png,5228922,0.6052,Success
+Cars179.png,45Z1590,0.3986,Success
+Cars18.png,M666YOB,0.5857,Success
+Cars180.png,WASHINGTONMPEACHWISTATEEVERGRCEN,0.7584,Success
+Cars181.png,JHD,0.7911,Success
+Cars182.png,VI2LAF,0.9424,Success
+Cars183.png,BRIT0001,0.9677,Success
+Cars184.png,SVICT,0.2107,Success
+Cars185.png,MFL9000,0.2543,Success
+Cars186.png,26SPR4,0.7498,Success
+Cars187.png,ALR486,0.9994,Success
+Cars188.png,,0,Not detected
+Cars189.png,CHO1ANOOO1,0.549,Success
+Cars19.png,JAFR2011COV067,0.5077,Success
+Cars190.png,KL5442670,0.8608,Success
+Cars191.png,3380KA03AB,0.9176,Success
+Cars192.png,E4GLE,0.9984,Success
+Cars193.png,1B89VSM,0.1969,Success
+Cars194.png,Not recognized,0,OCR failed
+Cars195.png,00,0.2857,Success
+Cars196.png,,0,Not detected
+Cars197.png,LR33TEE,0.9688,Success
+Cars198.png,MHO14V8866,0.6673,Success
+Cars199.png,INDHHO1AE8O1ZJ,0.5869,Success
+Cars2.png,PRENLR,0.3715,Success
+Cars20.png,,0,Not detected
+Cars200.png,3380KA03AB,0.9176,Success
+Cars201.png,LR33TEE,0.9688,Success
+Cars202.png,KWID,0.9996,Success
+Cars203.png,CZI7KODOB,0.6763,Success
+Cars204.png,BYOND,0.9919,Success
+Cars205.png,INOTACOP,0.8947,Success
+Cars206.png,HR26BU0280,0.6826,Success
+Cars207.png,ISONTOPOFTHISONE,0.9544,Success
+Cars208.png,V8,0.9983,Success
+Cars209.png,Not recognized,0,OCR failed
+Cars21.png,IRO,0.2768,Success
+Cars210.png,INDHHO1AE8O1ZJ,0.5869,Success
+Cars211.png,3AMYSTKPHTO,0.515,Success
+Cars212.png,KL65H4383,0.9975,Success
+Cars213.png,Not recognized,0,OCR failed
+Cars214.png,,0,Not detected
+Cars215.png,07765TNHO6,0.7277,Success
+Cars216.png,OPECLOLVIRGINIA,0.8539,Success
+Cars217.png,JAFR2011COV067,0.5077,Success
+Cars218.png,2525,0.9928,Success
+Cars219.png,03MG2784,0.9599,Success
+Cars22.png,MAMAJ,0.2307,Success
+Cars220.png,P055585,0.7438,Success
+Cars221.png,,0,Not detected
+Cars222.png,26SPR4,0.7498,Success
+Cars223.png,634MHN,0.3742,Success
+Cars224.png,,0,Not detected
+Cars225.png,JA6ZUAR,0.7817,Success
+Cars226.png,I954523,0.3083,Success
+Cars227.png,Not recognized,0,OCR failed
+Cars228.png,,0,Not detected
+Cars229.png,,0,Not detected
+Cars23.png,Not recognized,0,OCR failed
+Cars230.png,LR33TEE,0.9688,Success
+Cars231.png,GBIBTCE,0.7949,Success
+Cars232.png,130DU24,0.5984,Success
+Cars233.png,Not recognized,0,OCR failed
+Cars234.png,IMAU555,0.9665,Success
+Cars235.png,6J03JL0126,0.9228,Success
+Cars236.png,Not recognized,0,OCR failed
+Cars237.png,F615,0.2074,Success
+Cars238.png,HA,0.5862,Success
+Cars239.png,15LK10898,0.9999,Success
+Cars24.png,HR26BC5514,0.9862,Success
+Cars240.png,CDAF,0.9697,Success
+Cars241.png,3SAM1236,0.3925,Success
+Cars242.png,PRENLR,0.3715,Success
+Cars243.png,032784MG,0.9704,Success
+Cars244.png,Not recognized,0,OCR failed
+Cars245.png,HR26BR9044,0.9934,Success
+Cars246.png,TSLOIC108,0.2339,Success
+Cars247.png,,0,Not detected
+Cars248.png,HHIZDE1433,0.6151,Success
+Cars249.png,KA4240832,0.6333,Success
+Cars25.png,BYHAI136,0.2232,Success
+Cars250.png,PGOMN112,0.3771,Success
+Cars251.png,H982FKL,0.3282,Success
+Cars252.png,DAN54P,0.9988,Success
+Cars253.png,Not recognized,0,OCR failed
+Cars254.png,GOTZPOO,0.95,Success
+Cars255.png,MH20EJ0364,0.9966,Success
+Cars256.png,CEMD63LB,0.3471,Success
+Cars257.png,OKLA,0.755,Success
+Cars258.png,5957KAO1AC,0.7742,Success
+Cars259.png,MH20EE7598,0.995,Success
+Cars26.png,62324Z4Q8,0.4253,Success
+Cars260.png,IMAU5333,0.8774,Success
+Cars261.png,INDTSOBER,0.702,Success
+Cars262.png,,0,Not detected
+Cars263.png,454502CBMH,0.9994,Success
+Cars264.png,2010FAMU,0.7639,Success
+Cars265.png,M771278,0.7622,Success
+Cars266.png,07765TNHO6,0.7277,Success
+Cars267.png,4577222,0.4826,Success
+Cars268.png,,0,Not detected
+Cars269.png,Not recognized,0,OCR failed
+Cars27.png,DZI7YXR,0.9221,Success
+Cars270.png,72018299,0.471,Success
+Cars271.png,YESOSS,0.8419,Success
+Cars272.png,RXGLGU,0.5574,Success
+Cars273.png,BRIT0001,0.9677,Success
+Cars274.png,MANSA,0.8419,Success
+Cars275.png,BAIMAR,0.6105,Success
+Cars276.png,CZI7KODOB,0.6763,Success
+Cars277.png,Not recognized,0,OCR failed
+Cars278.png,,0,Not detected
+Cars279.png,TOYOAMMNZ16,0.463,Success
+Cars28.png,Not recognized,0,OCR failed
+Cars280.png,Not recognized,0,OCR failed
+Cars281.png,MH01DB0001,0.2462,Success
+Cars282.png,683611,0.4232,Success
+Cars283.png,Not recognized,0,OCR failed
+Cars284.png,MAKAL0S,0.5836,Success
+Cars285.png,HR26BR9044,0.9934,Success
+Cars286.png,MIDLYPH,0.601,Success
+Cars287.png,DL7CN5617,0.8858,Success
+Cars288.png,BAIMAR,0.6105,Success
+Cars289.png,,0,Not detected
+Cars29.png,Not recognized,0,OCR failed
+Cars290.png,Not recognized,0,OCR failed
+Cars291.png,R402A6379,0.1518,Success
+Cars292.png,Not recognized,0,OCR failed
+Cars293.png,GBIBTCE,0.7949,Success
+Cars294.png,01CCIAQ0018,0.1918,Success
+Cars295.png,8544,0.9962,Success
+Cars296.png,145,0.9999,Success
+Cars297.png,IMAU555,0.9665,Success
+Cars298.png,,0,Not detected
+Cars299.png,SDN7484U,0.9942,Success
+Cars3.png,DZI7YXR,0.9221,Success
+Cars30.png,JP76546,0.2581,Success
+Cars300.png,62324Z4Q8,0.4253,Success
+Cars301.png,6526JHD,0.9928,Success
+Cars302.png,50CCKL01,0.9999,Success
+Cars303.png,KL5442670,0.8608,Success
+Cars304.png,HNYCHL3,0.8749,Success
+Cars305.png,SEOMPCO159,0.5885,Success
+Cars306.png,LAWYER,0.6423,Success
+Cars307.png,M906090K,0.9995,Success
+Cars308.png,HR26BC5514,0.9914,Success
+Cars309.png,BABC0001,0.5566,Success
+Cars31.png,CEMD63LB,0.3471,Success
+Cars310.png,LGETOIL,0.8937,Success
+Cars311.png,I2141849,0.1964,Success
+Cars312.png,BES0B8,0.6403,Success
+Cars313.png,NBEYONDI,0.5721,Success
+Cars314.png,GPIV728CA,0.5228,Success
+Cars315.png,,0,Not detected
+Cars316.png,,0,Not detected
+Cars317.png,HR26BC5514,0.9862,Success
+Cars318.png,ALR486,0.9994,Success
+Cars319.png,FALLYU,0.9919,Success
+Cars32.png,MANSA,0.8419,Success
+Cars320.png,MAKAL0S,0.5836,Success
+Cars321.png,IOLC,0.2393,Success
+Cars322.png,700V,0.9053,Success
+Cars323.png,TN99F2378,0.7608,Success
+Cars324.png,VI2LAF,0.9424,Success
+Cars325.png,Not recognized,0,OCR failed
+Cars326.png,DL8CX4850,0.9985,Success
+Cars327.png,PGOMN112,0.3771,Success
+Cars328.png,IMAU555,0.9665,Success
+Cars329.png,L6M,0.5698,Success
+Cars33.png,,0,Not detected
+Cars330.png,036511,0.2533,Success
+Cars331.png,MR26CB1860,0.1754,Success
+Cars332.png,DZI7YXR,0.9221,Success
+Cars333.png,MH20EJ0364,0.9966,Success
+Cars334.png,E8JOLA,0.5461,Success
+Cars335.png,INOTACOP,0.8947,Success
+Cars336.png,DL8CX4850,0.9985,Success
+Cars337.png,,0,Not detected
+Cars338.png,,0,Not detected
+Cars339.png,QPLATECOH,0.5886,Success
+Cars34.png,DL7CN5617,0.8858,Success
+Cars340.png,WXSAFVL,0.7031,Success
+Cars341.png,TSLOIC108,0.2339,Success
+Cars342.png,MANSA,0.8419,Success
+Cars343.png,SKIPGAS,0.9985,Success
+Cars344.png,GOOGLE8,0.9197,Success
+Cars345.png,OHGMOOV4,0.1539,Success
+Cars346.png,3380KA03AB,0.9176,Success
+Cars347.png,Not recognized,0,OCR failed
+Cars348.png,BABC0001,0.5566,Success
+Cars349.png,PY56BXU,0.6443,Success
+Cars35.png,Not recognized,0,OCR failed
+Cars350.png,H0612,0.2072,Success
+Cars351.png,TEXASCB7LR6O5,0.2709,Success
+Cars352.png,Not recognized,0,OCR failed
+Cars353.png,3380KA03AB,0.9176,Success
+Cars354.png,Not recognized,0,OCR failed
+Cars355.png,BKTP4665,0.6775,Success
+Cars356.png,SMBSMARIZU,0.673,Success
+Cars357.png,Not recognized,0,OCR failed
+Cars358.png,P262FDX,0.483,Success
+Cars359.png,Not recognized,0,OCR failed
+Cars36.png,MIDLYPH,0.601,Success
+Cars360.png,DXD,0.156,Success
+Cars361.png,WASHINGTONMPEACHWISTATEEVERGRCEN,0.7584,Success
+Cars362.png,Not recognized,0,OCR failed
+Cars363.png,JJU,0.3398,Success
+Cars364.png,15132DL3CBD,0.2864,Success
+Cars365.png,ITN21B260768,0.3041,Success
+Cars366.png,MH208020,0.7629,Success
+Cars367.png,GOOGLE8,0.9197,Success
+Cars368.png,130DU24,0.5984,Success
+Cars369.png,15LK10898,0.9999,Success
+Cars37.png,FASTMRGINA,0.9277,Success
+Cars370.png,CHO1ANOOO1,0.549,Success
+Cars371.png,220,0.6491,Success
+Cars372.png,HRZGCE1485,0.4485,Success
+Cars373.png,TN218C6225,0.7952,Success
+Cars374.png,S7JD,0.6173,Success
+Cars375.png,CI4DEIA,0.4846,Success
+Cars376.png,B2228HM,0.8606,Success
+Cars377.png,BYHAI136,0.2232,Success
+Cars378.png,,0,Not detected
+Cars379.png,9239MHILGNKD,0.519,Success
+Cars38.png,OHGBCKY,0.7904,Success
+Cars380.png,HBK,0.1689,Success
+Cars381.png,12089563,0.5188,Success
+Cars382.png,CRAIG,0.9984,Success
+Cars383.png,Not recognized,0,OCR failed
+Cars384.png,DX103,0.6537,Success
+Cars385.png,,0,Not detected
+Cars386.png,887AB44,0.9999,Success
+Cars387.png,HR264Z5927,0.8796,Success
+Cars388.png,MR,0.7965,Success
+Cars389.png,887AB44,0.9999,Success
+Cars39.png,HH15BD8877,0.7408,Success
+Cars390.png,S8,0.5103,Success
+Cars391.png,BKMLF324,0.1994,Success
+Cars392.png,DZV649MYFLORIDACOMSUHSRINESIAI6,0.6426,Success
+Cars393.png,M771278,0.7622,Success
+Cars394.png,,0,Not detected
+Cars395.png,,0,Not detected
+Cars396.png,EEAPBR,0.5069,Success
+Cars397.png,Not recognized,0,OCR failed
+Cars398.png,TOYOAMMNZ16,0.463,Success
+Cars399.png,,0,Not detected
+Cars4.png,BES0B8,0.6403,Success
+Cars40.png,62324Z4Q8,0.4253,Success
+Cars400.png,1B89VSM,0.1969,Success
+Cars401.png,HR26BC5514,0.9914,Success
+Cars402.png,SEOMPCO159,0.5885,Success
+Cars403.png,Not recognized,0,OCR failed
+Cars404.png,BHR,0.3853,Success
+Cars405.png,Not recognized,0,OCR failed
+Cars406.png,1268D1,0.6626,Success
+Cars407.png,,0,Not detected
+Cars408.png,Not recognized,0,OCR failed
+Cars409.png,EK9ZZHF,0.4183,Success
+Cars41.png,XNTZDBG,0.491,Success
+Cars410.png,VIRGINIAFEBEKKPOOP,0.7263,Success
+Cars411.png,VIPERCOMIMANI,0.7127,Success
+Cars412.png,LR33TEE,0.9688,Success
+Cars413.png,8544,0.8756,Success
+Cars414.png,DRUNK,0.8804,Success
+Cars415.png,MH1ZNE8922,0.6949,Success
+Cars416.png,172TMJ,0.812,Success
+Cars417.png,BAD231,0.9964,Success
+Cars418.png,,0,Not detected
+Cars419.png,9239MHILGNKD,0.519,Success
+Cars42.png,BYHAI136,0.2232,Success
+Cars420.png,SKIPGAS,0.9985,Success
+Cars421.png,,0,Not detected
+Cars422.png,EENH2O7586,0.5471,Success
+Cars423.png,PP3RV,0.9862,Success
+Cars424.png,03MG2784,0.9599,Success
+Cars425.png,6526JHD,0.9928,Success
+Cars426.png,CRAIG,0.9984,Success
+Cars427.png,01CCIAQ001,0.7539,Success
+Cars428.png,DZI7YXR,0.9221,Success
+Cars429.png,KAISER,0.8536,Success
+Cars43.png,MH208020,0.7629,Success
+Cars430.png,BCG286,0.9627,Success
+Cars431.png,,0,Not detected
+Cars432.png,DL49AK49,0.9102,Success
+Cars44.png,AG0786,0.9805,Success
+Cars45.png,,0,Not detected
+Cars46.png,9239MHILGNKD,0.519,Success
+Cars47.png,S8,0.5103,Success
+Cars48.png,ALR486,0.9994,Success
+Cars49.png,F0261,0.1924,Success
+Cars5.png,3AMYSTKPHTO,0.5832,Success
+Cars50.png,BES0B8,0.6403,Success
+Cars51.png,YESOSS,0.8419,Success
+Cars52.png,HH15BD8877,0.7408,Success
+Cars53.png,CHIOOSE,0.9471,Success
+Cars54.png,LTM378,0.7694,Success
+Cars55.png,Not recognized,0,OCR failed
+Cars56.png,,0,Not detected
+Cars57.png,BKMLF324,0.1994,Success
+Cars58.png,MH01DB0001,0.2462,Success
+Cars59.png,4,0.7687,Success
+Cars6.png,,0,Not detected
+Cars60.png,802OS,0.9363,Success
+Cars61.png,TOYOAMMNZ16,0.463,Success
+Cars62.png,KATTUP,0.5458,Success
+Cars63.png,816EA4,0.5652,Success
+Cars64.png,TAXI,0.8638,Success
+Cars65.png,ORINNTE,0.4324,Success
+Cars66.png,Not recognized,0,OCR failed
+Cars67.png,MA1ABN7077,0.2471,Success
+Cars68.png,BUR216,0.6878,Success
+Cars69.png,KWID,0.9947,Success
+Cars7.png,YSX213,0.9802,Success
+Cars70.png,,0,Not detected
+Cars71.png,Not recognized,0,OCR failed
+Cars72.png,DL7CN5617,0.8858,Success
+Cars73.png,TN99F2378,0.7608,Success
+Cars74.png,CZI7KODOB,0.6763,Success
+Cars75.png,Not recognized,0,OCR failed
+Cars76.png,15MHF31,0.6981,Success
+Cars77.png,HR26CU6799,0.9511,Success
+Cars78.png,KL5442670,0.8608,Success
+Cars79.png,LGETOIL,0.8937,Success
+Cars8.png,6526JHD,0.9928,Success
+Cars80.png,BAD231,0.9964,Success
+Cars81.png,Not recognized,0,OCR failed
+Cars82.png,Not recognized,0,OCR failed
+Cars83.png,CO8001TEVDN,0.4683,Success
+Cars84.png,HR26BC5514,0.9862,Success
+Cars85.png,Not recognized,0,OCR failed
+Cars86.png,140X9937HH,0.8932,Success
+Cars87.png,STSLA,0.7311,Success
+Cars88.png,L3,0.3968,Success
+Cars89.png,55,0.3226,Success
+Cars9.png,MHO14V8866,0.6673,Success
+Cars90.png,,0,Not detected
+Cars91.png,F0261,0.1924,Success
+Cars92.png,HA,0.5862,Success
+Cars93.png,Not recognized,0,OCR failed
+Cars94.png,NBEYONDI,0.5721,Success
+Cars95.png,HA,0.5862,Success
+Cars96.png,PGOMN112,0.3771,Success
+Cars97.png,05MG19094HOD,0.7769,Success
+Cars98.png,VWORRYJUAA,0.3446,Success
+Cars99.png,MAKAL0S,0.5836,Success
